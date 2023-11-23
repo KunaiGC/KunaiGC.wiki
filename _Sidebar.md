@@ -10,4 +10,5 @@ User Manual
   * [Program the Flash](Program-the-Flash)
   * [Installation](Installation)
   * [Testing and Using the KunaiGC](Test-and-Use-the-KunaiGC)
+  * [Update the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Update-the-KunaiGC)
 
