@@ -1,5 +1,5 @@
 # Compatibility
-The **KunaiGC** will work on every version. But **only** the **DOL-001**-Version (that one with the Digital Out-Port) is compatible with the QSB.
+The **KunaiGC** will work on every version. But **only** the **DOL-001**-Version (that one with the Digital Out-Port) are being sold by the shops.
 
 <img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/where2start/gc_w_component.jpg" width=60% height=60%>\
 
