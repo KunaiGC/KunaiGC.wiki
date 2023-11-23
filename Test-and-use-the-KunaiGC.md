@@ -22,7 +22,7 @@ The **KunaiGC** starts the original IPL by default. But if you rename a dol-file
 If you want to use Cubeboot just rename your _ipl.dol_ into _boot.dol_ and place the customized _cubeboot.dol_ into the KUNAIGC folder and rename it to _ipl.dol_.
 
 ## Remapping the buttons
-Every button can be remapped to boot into an other program. Just rename the designated dol-files into one of the following and press its button on startup. Just place the dol-files into the root of your SD-Card. Even start and z can be remapped, but you cant enter the recovery or debugging mode as long these dol-files are present on the SD-Card.
+Every button can be remapped to boot into an other program. Just rename the designated dol-files into one of the following and press its button on startup. Just place the dol-files into the root of your SD-Card.
 The possible dol-files are:
 * _a.dol_
 * _b.dol_
