@@ -1,5 +1,5 @@
 # KunaiUpdater
-To update your internal Swiss and your KunaiGC firmware, just put the _KunaiUpdater.dol_ in the _KUNAIGC-folder_ located on the root of your SD-Card. 
+To update your internal Swiss and your KunaiGC firmware, just put the _KunaiUpdater.dol_ in the _KUNAIGC-folder_ and start it though swiss. 
 The updated versions of the KunaiGC firmware and swiss need to be placed in the _KUNAIGC-folder_ aswell and need to be named as shown below:
 * Kunai firmware: KunaiLoader.dol
 * swiss version: swiss.dol
