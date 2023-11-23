@@ -9,6 +9,7 @@
 [4. Program the Flash](https://github.com/KunaiGC/KunaiGC/wiki/Program-the-Flash)\
 [5. Installation](https://github.com/KunaiGC/KunaiGC/wiki/Installation)\
 [6. Test and use the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Test-and-Use-the-KunaiGC)
+[7. Update the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Update-the-KunaiGC)
 
 ## Featureset
 The **KunaiGC** is an all-in-one IPL replacement for the Nintendo Gamecube and has the following features:
