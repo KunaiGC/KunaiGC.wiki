@@ -35,8 +35,8 @@ Now you can take the assembled and programmed **KunaiGC** and solder it directly
   <img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/solderkunai/soldered_kunai.jpg" width=70% height=70%>
 
 **To check the soldering you can test at this points:**\
-  <img src="https://github.com/KunaiGC/KunaiGC/blob/e74e694fb9b1ebc6c7877027f4c3de27b43bf00e/images/testpoints_1.jpg" width=70% height=70%>
-  <img src="https://github.com/KunaiGC/KunaiGC/blob/e74e694fb9b1ebc6c7877027f4c3de27b43bf00e/images/testpoints_2.jpg" width=70% height=70%>
+  <img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testpoints_1.jpg" width=70% height=70%>
+  <img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testpoints_2.jpg" width=70% height=70%>
 
 **With that finished you can put on the heatsink for good and screw it down.**
 
