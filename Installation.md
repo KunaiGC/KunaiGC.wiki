@@ -34,11 +34,12 @@ Align the KunaiGC and check if it fits in a proper way:\
 Now you can take the assembled and programmed **KunaiGC** and solder it directly to the QSB:\
   <img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/solderkunai/soldered_kunai.jpg" width=70% height=70%>
 
+## Testing:
 **To check the soldering you can test at this points:**\
   <img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testpoints_1.jpg" width=70% height=70%>
   <img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testpoints_2.jpg" width=70% height=70%>
 
-**With that finished you can put on the heatsink for good and screw it down.**
+**Once you have checked the installation, you can reassemble the console.**
 
 
 
