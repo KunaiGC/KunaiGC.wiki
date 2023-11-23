@@ -10,4 +10,4 @@ By starting the flashing process a loading screen including a progression bar wi
 
 ![](https://github.com/KunaiGC/KunaiGC/blob/main/images/KunaiUpdater/KunaiUpdater_loading.png)
 
-Once the update is complete, the KunaiUpdater menu should reappear. Please power cycle the console.
+Once the update is complete, the KunaiUpdater menu should reappear. Now power cycle the console and the update is complete.
