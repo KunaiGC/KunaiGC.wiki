@@ -15,7 +15,7 @@ Hold the Start-button on startup and you boot directly into an onboard Swiss-Ver
 
 ## KunaiRecovery
 Hold the Z-button on startup and you boot into the KunaiRecovery. The **KunaiGC** can be de-/activated and the passthrough can be set here.  
-<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/zbutton.jpg" width=60% height=60%>
+<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/zbutton.png" width=60% height=60%>
 
 ## Original and custom IPL
 The **KunaiGC** starts the original IPL by default. But if you rename a dol-file you want to _ipl.dol_ and place it in the folder "KUNAIGC" on your SD-Card, the **KunaiGC** will boot automatically this program.
