@@ -1,6 +1,11 @@
 Building the KunaiGC need several things beside the PCB and QSB. The KunaiGC boardfiles are available in the repo.
 
-To assemble one pcb you need these parts:
+### Recommend PCB thickness: 
+* QSB: 1,2 mm
+* KunaiGC: 0,8 mm
+
+
+### BOM:
 
 Designator | part | name/value | qty. | size 
 --- | --- | --- | --- | --- 
