@@ -28,8 +28,6 @@ The possible dol-files are:
 * _b.dol_
 * _x.dol_
 * _y.dol_
-* _z.dol_
-* _start.dol_
 * _left.dol_
 * _right.dol_
 * _up.dol_
