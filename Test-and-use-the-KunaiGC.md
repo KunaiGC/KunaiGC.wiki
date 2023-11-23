@@ -33,8 +33,3 @@ The possible dol-files are:
 * _left.dol_
 * _right.dol_
 * _up.dol_
-<br/>
-
-***
-
-**Work is currently in progress to allow Swiss to communicate directly with the KunaiGC to load files onto the KunaiGC internal flash.**
