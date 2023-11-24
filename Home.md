@@ -8,7 +8,7 @@
 [3. Build the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Build-the-KunaiGC)\
 [4. Program the Flash](https://github.com/KunaiGC/KunaiGC/wiki/Program-the-Flash)\
 [5. Installation](https://github.com/KunaiGC/KunaiGC/wiki/Installation)\
-[6. Test and use the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Test-and-Use-the-KunaiGC)
+[6. Test and use the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Test-and-Use-the-KunaiGC)\
 [7. Update the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Update-the-KunaiGC)
 
 ## Featureset
