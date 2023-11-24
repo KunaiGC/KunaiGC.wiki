@@ -1,8 +1,8 @@
 # KunaiUpdater
 To update your internal Swiss and your KunaiGC firmware, just put the _KunaiUpdater.dol_ in the _KUNAIGC-folder_ and start it through swiss. You will find the _KunaiUpdater.dol_ in the latest [release](https://github.com/KunaiGC/KunaiGC/releases). 
-The updated versions of the KunaiGC firmware and swiss need to be placed in the _KUNAIGC-folder_ aswell and need to be named as shown below:
-* Kunai firmware: KunaiLoader.dol
-* swiss version: swiss.dol
+The updated versions of the KunaiGC firmware and swiss need to be placed in the _KUNAIGC-folder_ as well:
+* Kunai firmware: _KunaiLoader.dol_ **-> There is no need of a firmware update right now! You will find the KunaiLoader.dol in the nex release.**
+* Swiss version: _swiss.dol_
 
 ![](https://github.com/KunaiGC/KunaiGC/blob/main/images/KunaiUpdater/KunaiUpdater_menu.png)
 
