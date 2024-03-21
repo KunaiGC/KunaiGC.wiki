@@ -10,24 +10,33 @@ By hold the D-Pad down on startup you'll get the debugging information as shown 
 **At this moment you know, that the **KunaiGC** is soldered correctly and works as it should.**
 
 ## Boot directly into Swiss
-Hold the Start-button on startup and you boot directly into an onboard Swiss-Version without any SD-Card needed:  
-<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/start_swiss.jpg" width=60% height=60%>
+Hold the Start-button on startup and you boot directly into an onboard Swiss-Version without any SD-Card needed.
 
-## KunaiRecovery
-Hold the Z-button on startup and you boot into the KunaiRecovery. The **KunaiGC** can be de-/activated and the passthrough can be set here.  
-<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/zbutton.png" width=60% height=60%>
+## Boot directly into GBI
+Hold the X-button on startup and you boot directly into an onboard GBI-Version without any SD-Card needed. **This only works with KunaiLoader version 1.1 or higher** and you need to upload the gbi.dol to the internal flash first. Look at [Update the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Update-the-KunaiGC), how to do that.
+
+## KunaiUpdater
+At startup, hold down the Z key to launch KunaiUpdater. Here you can specify the start behavior.
+You can choose between booting from the SD card, the internal swiss or the internal gbi. The assignment of Start or X to start internal Swiss/GBI is independent of this.
+
+ **This only works with KunaiLoader version 1.1 or higher.** How to update the firmware is described in detail on the Updating page: [Update the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Update-the-KunaiGC).
+ 
+<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/KunaiUpdater/KunaiUpdater_menu_2.png" width=60% height=60%>
 
 ## Original and custom IPL
-The **KunaiGC** starts the original IPL by default. But if you rename a dol-file you want to _ipl.dol_ and place it in the folder "KUNAIGC" on your SD-Card, the **KunaiGC** will boot automatically this program.
+The **KunaiGC** starts the original IPL by default. But if you rename any dol-file you want to _ipl.dol_ and place it in the folder "KUNAIGC" on your SD-Card, the **KunaiGC** will boot automatically this program.
 If you want to use Cubeboot just rename your _ipl.dol_ into _boot.dol_ and place the customized _cubeboot.dol_ into the KUNAIGC folder and rename it to _ipl.dol_.
 
 ## Remapping the buttons
-Every button can be remapped to boot into an other program. Just rename the designated dol-files into one of the following and press its button on startup. Just place the dol-files into the root of your SD-Card.
+Almost every button can be remapped to boot into an other program. Just rename the designated dol-files into one of the following and press its button on startup. Just place the dol-files into the root of your SD-Card.
 The possible dol-files are:
 * _a.dol_
 * _b.dol_
-* _x.dol_
 * _y.dol_
 * _left.dol_
 * _right.dol_
 * _up.dol_
+
+## Using the igr feature from Swiss
+To use the igr-feature from swiss, activate it in swiss **Ingame-Reset: igr.dol** and place the _igr.dol_ from the release into the root of your SD-card.
+<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/swiss_igr.jpg" width=60% height=60%>
