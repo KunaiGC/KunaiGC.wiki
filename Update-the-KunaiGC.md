@@ -1,42 +1,25 @@
-# Bootsequences
-<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/Kunai_Controller_Manual_final.png" width=110% height=110%>  
+# Updating the KunaiGC
 
-To test the **KunaiGC** Features you can look at the boot process shown in the picture above. They are described in more detail below.
+![](https://github.com/KunaiGC/KunaiGC/blob/main/images/KunaiUpdater/KunaiUpdater_menu_2.png)
 
-## Debugging Mode
-By hold the D-Pad down on startup you'll get the debugging information as shown below:  
-<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/ddown.jpg" width=60% height=60%>
+## Installation and update
 
-**At this moment you know, that the **KunaiGC** is soldered correctly and works as it should.**
+With KunaiLoader Version 1.1 and higher the KunaiUpdater is accessible by holding the Z-button at startup. 
+The Loader searchs the KUNAIGC folder on your SD. To update your internal Swiss, internal GBI and your KunaiGC firmware, just place the following files into this folder:
+-  _KunaiLoader.dol_ to update your KunaiGC-firmware
+- _swiss.dol_ to update your internal Swiss version
+- _gbi.dol_ to update your internal GBI version
 
-## Boot directly into Swiss
-Hold the Start-button on startup and you boot directly into an onboard Swiss-Version without any SD-Card needed.
+If you want to install one of the previous programs to you KunaiGC, just place its dol-file into the KUNAIGC folder as described above. Keep in mind that purchased KunaiGCs won't have GBI preinstalled.
 
-## Boot directly into GBI
-Hold the X-button on startup and you boot directly into an onboard GBI-Version without any SD-Card needed. **This only works with KunaiLoader version 1.1 or higher** and you need to upload the gbi.dol to the internal flash first. Look at [Update the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Update-the-KunaiGC), how to do that.
+By starting the flashing process a loading screen including a progression bar will appear. **Please do not cut power or restart your console during this process. This could cause unrecoverable damage to the KunaiGC.**
 
-## KunaiUpdater
-At startup, hold down the Z key to launch KunaiUpdater. Here you can specify the start behavior.
-You can choose between booting from the SD card, the internal swiss or the internal gbi. The assignment of Start or X to start internal Swiss/GBI is independent of this.
+Once the update is complete, the KunaiUpdater menu should reappear. Now power cycle the console and the update is complete.
 
- **This only works with KunaiLoader version 1.1 or higher.** How to update the firmware is described in detail on the Updating page: [Update the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Update-the-KunaiGC).
- 
-<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/KunaiUpdater/KunaiUpdater_menu_2.png" width=60% height=60%>
+## Updating the Loader to Version 1.1 or higher
+With KunaiLoader version 1.0 you can't access the Updater by holding the Z-button. To update the Loader place _KunaiLoader.dol_ into the KUNAIGC folder and rename a second _KunaiLoader.dol_ into _recovery.dol_ Take the file from the latest [release](https://github.com/KunaiGC/KunaiGC/releases). Now hold the Z-button at startup.
 
-## Original and custom IPL
-The **KunaiGC** starts the original IPL by default. But if you rename any dol-file you want to _ipl.dol_ and place it in the folder "KUNAIGC" on your SD-Card, the **KunaiGC** will boot automatically this program.
-If you want to use Cubeboot just rename your _ipl.dol_ into _boot.dol_ and place the customized _cubeboot.dol_ into the KUNAIGC folder and rename it to _ipl.dol_.
+By starting the flashing process a loading screen including a progression bar will appear. **Please do not cut power or restart your console during this process. This could cause unrecoverable damage to the KunaiGC.**
 
-## Remapping the buttons
-Almost every button can be remapped to boot into an other program. Just rename the designated dol-files into one of the following and press its button on startup. Just place the dol-files into the root of your SD-Card.
-The possible dol-files are:
-* _a.dol_
-* _b.dol_
-* _y.dol_
-* _left.dol_
-* _right.dol_
-* _up.dol_
-
-## Using the igr feature from Swiss
-To use the igr-feature from swiss, activate it in swiss **Ingame-Reset: igr.dol** and place the _igr.dol_ from the release into the root of your SD-card.
-<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/swiss_igr.png" width=60% height=60%>
+Once the update is complete, the KunaiUpdater menu should reappear. Now power cycle the console and the update is complete.
+Please **DELETE** the _revocery.dol_ afterwards.
