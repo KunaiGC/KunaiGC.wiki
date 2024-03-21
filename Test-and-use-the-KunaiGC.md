@@ -39,4 +39,4 @@ The possible dol-files are:
 
 ## Using the igr feature from Swiss
 To use the igr-feature from swiss, activate it in swiss **Ingame-Reset: igr.dol** and place the _igr.dol_ from the release into the root of your SD-card.
-<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/swiss_igr.jpg" width=60% height=60%>
+<img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/swiss_igr.png" width=60% height=60%>
