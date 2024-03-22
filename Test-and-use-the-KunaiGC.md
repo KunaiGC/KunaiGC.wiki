@@ -16,8 +16,8 @@ Hold the Start-button on startup and you boot directly into an onboard Swiss-Ver
 Hold the X-button on startup and you boot directly into an onboard GBI-Version without any SD-Card needed. **This only works with KunaiLoader version 1.1 or higher** and you need to upload the gbi.dol to the internal flash first. Look at [Update the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Update-the-KunaiGC), how to do that.
 
 ## Boot Default
-At startup, hold down the Z key to launch KunaiUpdater. Here you can specify the default start behavior.
-You can choose between booting from the SD card, the internal swiss or the internal gbi. The assignment of Start or X to start internal Swiss/GBI is independent of this.
+At startup, hold down the Z key to launch KunaiMenu. Here you can specify the default start behavior.
+You can choose between booting from the SD card, the internal swiss or the internal GBI (Game Boy Interface). The assignment of Start or X to start internal Swiss/GBI is independent of this.
 
  **This only works with KunaiLoader version 1.1 or higher.** How to update the firmware is described in detail on the Updating page: [Update the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Update-the-KunaiGC).
  
@@ -37,7 +37,7 @@ The possible dol-files are:
 * _right.dol_
 * _up.dol_
 
-## Using the igr feature from Swiss
+## Using the Ingame-Reset (igr) feature from Swiss
 To use the igr-feature from swiss, activate it in swiss **Ingame-Reset: igr.dol** and place the _igr.dol_ from the release into the root of your SD-card.
 
 <img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/testusingkunai/swiss_igr.png" width=60% height=60%>
