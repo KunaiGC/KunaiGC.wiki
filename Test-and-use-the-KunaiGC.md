@@ -12,7 +12,7 @@ By hold the D-Pad down on startup you'll get the debugging information as shown 
 ## Boot directly into Swiss
 Hold the Start-button on startup and you boot directly into an onboard Swiss-Version without any SD-Card needed.
 
-## Boot directly into GBI
+## Boot directly into GBI (Game Boy Interface)
 Hold the X-button on startup and you boot directly into an onboard GBI-Version without any SD-Card needed. **This only works with KunaiLoader version 1.1 or higher** and you need to upload the gbi.dol to the internal flash first. Look at [Update the KunaiGC](https://github.com/KunaiGC/KunaiGC/wiki/Update-the-KunaiGC), how to do that.
 
 ## Boot Default
