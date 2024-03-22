@@ -15,12 +15,12 @@
 The **KunaiGC** is an all-in-one IPL replacement for the Nintendo Gamecube and has the following features:
 
 * QSB - Quick Solder Board for easy installation process
-* Flash storage - boot directly into Swiss
+* Flash storage - boot directly into Swiss or GBI
+* configurable boot-behavior
 * Button mapped .dol file loading 
 * Boot discs from all regions via build-in swiss
-* KunaiUpdater - Update build-in Swiss and Firmware via SD-Card
+* KunaiUpdater - Update build-in Swiss, GBI and Firmware via SD-Card
 * KunaiRecovery
 * Cubeboot support
-* upcoming: configurable boot-behavior
 
 <img src="https://github.com/KunaiGC/KunaiGC/blob/main/images/solderkunai/soldered_kunai.jpg" width=65% height=65%>
