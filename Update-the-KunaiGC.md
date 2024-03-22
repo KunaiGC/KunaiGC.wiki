@@ -10,7 +10,7 @@ To update your internal Swiss, internal GBI and your KunaiGC firmware, just plac
 - _swiss.dol_ to update your internal Swiss version
 - _gbi.dol_ to update your internal GBI (Game Boy Player) version
 
-If you want to install one of the previous programs to you KunaiGC, just place its dol-file into the KUNAIGC folder as described above. Keep in mind that purchased KunaiGC chips won't have GBI preinstalled.
+If you want to install one of the previous programs to you KunaiGC, just place its dol-file into the KUNAIGC folder as described above. To write a .dol-cli, it has to be renamed in .dol before. Keep in mind that purchased KunaiGC chips won't have GBI preinstalled.
 
 By starting the flashing process a loading screen including a progression bar will appear. **Please do not cut power or restart your console during this process. This could cause unrecoverable damage to the KunaiGC.**
 
